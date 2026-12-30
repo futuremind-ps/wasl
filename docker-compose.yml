@@ -1,0 +1,12 @@
+services:
+  wasl:
+    build: .
+    ports:
+      - "4000:4000"
+    environment:
+      JWT_SECRET: "change-me-to-a-long-random-secret"
+      SEED_DEMO: "1"
+    volumes:
+      - wasl-data:/app/data
+volumes:
+  wasl-data:
